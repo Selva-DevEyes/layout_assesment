@@ -183,6 +183,12 @@ header .logo span {
         position:relative;
     }
 
+    header.scrolled {
+        border-radius: 0px;
+        width: calc(100% - 0px);
+        top: 0px;
+    }
+
     .hamburger{
         display:block;
     }
@@ -208,7 +214,7 @@ header .logo span {
         background:var(--primary-color);
         display:flex;
         flex-direction:column;
-        justify-content:center;
+        justify-content: start;
         align-items:center;
         transition:right .4s ease;
         z-index:999;
@@ -224,7 +230,7 @@ header .logo span {
         text-align:center;
         flex-direction:column;
         gap:18px;
-        margin:0;
+        margin: 40px 0 0 0;
         padding:0;
     }
 
@@ -347,7 +353,7 @@ Hero Section
 @media (max-width:768px) {
 
     .about-us {
-        padding: 20px;
+        padding: 36px 20px;
     }
 
     .about-us .container {
