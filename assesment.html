@@ -38,7 +38,7 @@
                 </ul>
 
                 <!-- Move button inside -->
-                <button class="nav-btn">
+                <button class="primary-btn">
                     <a href="#contact">Reach Out to Us</a>
                 </button>
             </nav>
@@ -46,45 +46,66 @@
     </header>
 
     <main>
+        <!-- Hero Section -->
         <section class="hero">
             <div class="container">
                 <h1>Welcome to Our Website</h1>
                 <p>Your one-stop solution for all your needs. We provide top-notch services to help you succeed.</p>
-                <button>Get Started</button>
+                <button class="primary-btn">
+                    <a href="#contact">Get Started</a>
+                </button>
             </div>
         </section>
 
+        <!-- About us Section -->
         <section class="about-us">
             <div class="container">
-                <h2>About Us</h2>
-                <p>We are a team of dedicated professionals committed to delivering high-quality services. Our mission
-                    is to provide exceptional value to our clients and help them achieve their goals.</p>
+                <div class="about-content">
+                    <h2>About Us</h2>
+                    <p>We are a team of dedicated professionals committed to delivering high-quality services. Our
+                        mission
+                        is to provide exceptional value to our clients and help them achieve their goals.</p>
+                </div>
+                <img src="img/placeholder.webp" alt="About Us">
+            </div>
+        </section>
+
+        <!-- Status Section -->
+        <section class="stats">
+            <div class="container">
+                <div class="stat-box">
+                    <h3 class="counter" data-target="280">0</h3>
+                    <p>Projects Completed</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3 class="counter" data-target="50">0</h3>
+                    <p>Happy Clients</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3 class="counter" data-target="5">0</h3>
+                    <p>Years Experience</p>
+                </div>
             </div>
         </section>
     </main>
 
     <footer>
-        <div class="container">
-            <img src="logo.png" alt="Company Logo">
-            <ul>
-                <li><a href="#">Privacy Policy</a></li>
-                <li><a href="#">Terms of Service</a></li>
-                <li><a href="#">Contact Us</a></li>
-            </ul>
+        <div class="footer">
+            <div class="container">
+                <a href="" class="logo">Code<span>by</span>Selvam</a>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
         </div>
-        <p>&copy; 2024 Your Company. All rights reserved.</p>
+        <p>&copy; 2026 CodebySelvam. All rights reserved.</p>
     </footer>
 
-    <script>
-
-        const hamburger = document.getElementById("hamburger");
-        const navMenu = document.getElementById("navMenu");
-
-        hamburger.addEventListener("click", () => {
-            navMenu.classList.toggle("active");
-        });
-
-    </script>
+    <script src="main.js"></script>
 
 </body>
 
